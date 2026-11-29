@@ -1,6 +1,6 @@
 # Bazuca Owl
 
-Keeps your Mac awake from the menu bar — a lightweight alternative to Caffeine/Amphetamine.
+Keeps your Mac awake from the menu bar — an alternative to Caffeine and Amphetamine.
 
 ## Features
 
