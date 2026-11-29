@@ -22,13 +22,7 @@ macOS 12 or later, Apple silicon or Intel (one universal app).
 **System Settings › Privacy & Security**, scroll down and click **Open Anyway** next to "Bazuca Owl" (only the first time).
 4. Only for "Keep apps active": allow it in **System Settings › Privacy & Security › Accessibility**.
 
-To start it automatically at login, run once in Terminal:
-
-```sh
-"/Applications/Bazuca Owl.app/Contents/MacOS/Bazuca Owl" install
-```
-
-(`uninstall` removes it again.)
+The first time you open it, Bazuca Owl also starts at every login. To stop that, right-click the owl in the menu bar and turn off **Start at Login**.
 
 Because the app isn't signed with a paid Apple certificate, macOS asks for the permissions again after each update.
 

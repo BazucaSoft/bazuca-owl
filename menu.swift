@@ -51,6 +51,11 @@ final class MenuBar: NSObject {
         if #available(macOS 14.4, *) { keep.subtitle = hint } else { keep.toolTip = hint }
         menu.addItem(keep)
         menu.addItem(.separator())
+        let login = NSMenuItem(title: "Start at Login", action: #selector(toggleLogin(_:)), keyEquivalent: "")
+        login.target = self
+        login.state = startsAtLogin() ? .on : .off
+        menu.addItem(login)
+        menu.addItem(.separator())
         menu.addItem(withTitle: "Quit Bazuca Owl", action: #selector(quit), keyEquivalent: "q").target = self
         return menu
     }
@@ -99,6 +104,8 @@ final class MenuBar: NSObject {
             apply()
         }
     }
+
+    @objc private func toggleLogin(_ mi: NSMenuItem) { setStartAtLogin(mi.state == .off) }
 
     @objc private func quit() { exit(0) }  // launchd only restarts on a crash
 }
